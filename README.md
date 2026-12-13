@@ -6,6 +6,6 @@
 
 ### 传送门
 
-Blog：[https://chenpipi.cn](https://chenpipi.cn)
+Blog：[https://chenpipi.com](https://chenpipi.com)
 
 Gitee：[https://gitee.com/ichenpipi](https://gitee.com/ichenpipi)
